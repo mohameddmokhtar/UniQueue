@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Active queue (Staff) - UniQueue</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body data-page="staff">
+  <div id="site-header"></div>
+
+  <main class="page">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / Active queue</nav>
+      <span class="owner-tag">F6 Staff Queue Management, owner: Unassigned</span>
+      <h1 class="page-title">Active queue</h1>
+      <p class="page-sub">Staff view: manage the queue for one service.</p>
+
+      <div class="staff-bar">
+        <label for="staff-service">Service</label>
+        <select id="staff-service"></select>
+        <span class="badge badge-wait" id="count-waiting"></span>
+        <span class="badge badge-service" id="count-service"></span>
+        <button type="button" class="btn btn-outline" id="staff-refresh">Refresh queue</button>
+      </div>
+
+      <div id="message" role="status" aria-live="polite" class="alert"></div>
+      <div id="staff-table"></div>
+    </div>
+    <div id="site-footer"></div>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/staff.js"></script>
+</body>
+</html>

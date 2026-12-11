@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book an appointment - UniQueue</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body data-page="book">
+  <div id="site-header"></div>
+
+  <main class="page">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / Book an appointment</nav>
+      <span class="owner-tag">F2 Appointment Booking, owner: Johnny Hany (19006575)</span>
+      <h1 class="page-title">Book an appointment</h1>
+      <p class="page-sub">Choose a service, a date and a free time.</p>
+
+      <form class="card" id="book-form" novalidate style="padding:24px">
+        <div class="field">
+          <label for="service">Service</label>
+          <select id="service"></select>
+        </div>
+        <div class="field">
+          <label for="date">Date</label>
+          <input type="date" id="date">
+        </div>
+        <div class="field">
+          <span class="field-label" id="times-label">Available times</span>
+          <div class="slot-list" id="slots" role="group" aria-labelledby="times-label"></div>
+          <p class="hint">Struck-through times are unavailable.</p>
+        </div>
+
+        <div class="summary" aria-live="polite">
+          <strong>Summary</strong>
+          <div id="sum-service">Service: -</div>
+          <div id="sum-date">Date: -</div>
+          <div id="sum-time">Time: -</div>
+        </div>
+
+        <button class="btn btn-primary" type="submit">Confirm booking</button>
+        <div id="message" role="status" aria-live="polite" class="alert"></div>
+      </form>
+    </div>
+    <div id="site-footer"></div>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/book.js"></script>
+</body>
+</html>

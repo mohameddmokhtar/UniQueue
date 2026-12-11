@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rate your experience - UniQueue</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body data-page="feedback">
+  <div id="site-header"></div>
+
+  <main class="page">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / Rate your experience</nav>
+      <span class="owner-tag">F5 Feedback &amp; Ratings, owner: Yehia Osama (19006551)</span>
+      <h1 class="page-title">Rate your experience</h1>
+      <p class="page-sub">Tell us how your visit went.</p>
+
+      <form class="card" id="feedback-form" novalidate style="padding:24px">
+        <div class="field">
+          <label for="visit">Completed visit</label>
+          <select id="visit"></select>
+          <p class="field-error" id="visit-error"></p>
+        </div>
+        <div class="field">
+          <span class="field-label" id="rating-label">How was your experience?</span>
+          <div class="rating" id="rating" role="radiogroup" aria-labelledby="rating-label">
+            <button type="button" class="rate-btn" role="radio" aria-checked="false" data-value="1">1</button>
+            <button type="button" class="rate-btn" role="radio" aria-checked="false" data-value="2">2</button>
+            <button type="button" class="rate-btn" role="radio" aria-checked="false" data-value="3">3</button>
+            <button type="button" class="rate-btn" role="radio" aria-checked="false" data-value="4">4</button>
+            <button type="button" class="rate-btn" role="radio" aria-checked="false" data-value="5">5</button>
+          </div>
+          <p class="hint">1 = poor, 5 = excellent</p>
+          <p class="field-error" id="rating-error"></p>
+        </div>
+        <div class="field">
+          <label for="comment">Additional comments</label>
+          <textarea id="comment" maxlength="500" placeholder="Write your feedback here..."></textarea>
+          <p class="hint"><span id="comment-count">0</span>/500 characters (optional)</p>
+          <p class="field-error" id="comment-error"></p>
+        </div>
+        <button class="btn btn-primary" type="submit" id="submit-btn">Submit feedback</button>
+        <div id="message" role="status" aria-live="polite" class="alert"></div>
+      </form>
+
+      <h2 class="section-title">Your feedback</h2>
+      <div id="history"></div>
+    </div>
+    <div id="site-footer"></div>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/feedback.js"></script>
+</body>
+</html>

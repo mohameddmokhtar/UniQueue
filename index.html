@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UniQueue - Home</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main class="page">
+    <div class="container">
+      <span class="owner-tag">Home page, owner: Team</span>
+
+      <div class="home-top">
+        <div class="welcome">
+          <h1 class="page-title">Welcome to UniQueue</h1>
+          <p class="page-sub">Access campus services without the wait.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="services.html">Find a service</a>
+            <a class="btn btn-outline" href="book.html">Book an appointment</a>
+            <a class="btn btn-outline" href="queue.html">Join a queue</a>
+          </div>
+        </div>
+        <!-- Yellow ticket: filled in by home.js -->
+        <a class="ticket" id="home-ticket" href="queue.html"></a>
+      </div>
+
+      <h2 class="section-title">Service shortcuts</h2>
+      <div class="grid grid-4" id="shortcuts"></div>
+
+      <h2 class="section-title">My activity</h2>
+      <div class="grid grid-3" id="activity"></div>
+
+      <h2 class="section-title">Campus weather</h2>
+      <section class="card weather-card" aria-live="polite" id="weather">
+        <p>Loading live weather...</p>
+      </section>
+    </div>
+    <div id="site-footer"></div>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

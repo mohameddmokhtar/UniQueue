@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My live queue - UniQueue</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body data-page="queue">
+  <div id="site-header"></div>
+
+  <main class="page">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / My live queue</nav>
+      <span class="owner-tag">F3 Live Queue Tracking, owner: Sufyan Emam (19003282)</span>
+      <h1 class="page-title">My live queue</h1>
+      <p class="page-sub">Follow your place in line from anywhere.</p>
+
+      <div id="message" role="status" aria-live="polite" class="alert"></div>
+
+      <!-- Shown when the student IS in a queue -->
+      <section id="active-view" hidden>
+        <div class="ticket" id="ticket"></div>
+        <p style="margin:14px 0"><span class="badge" id="queue-badge"></span></p>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="refresh-btn">Refresh status</button>
+          <button type="button" class="btn btn-danger" id="leave-btn">Leave queue</button>
+        </div>
+      </section>
+
+      <!-- Shown when the student is NOT in a queue -->
+      <section id="join-view" hidden>
+        <div class="empty" style="margin-bottom:18px">You are not currently in a queue.</div>
+        <form class="card" id="join-form" novalidate style="max-width:520px">
+          <h2 style="margin-bottom:12px">Join a queue</h2>
+          <div class="field">
+            <label for="join-service">Service</label>
+            <select id="join-service"><option value="">Select a campus service</option></select>
+          </div>
+          <button class="btn btn-primary" type="submit">Join queue</button>
+        </form>
+      </section>
+
+      <form class="card" id="lookup-form" novalidate style="max-width:520px;margin-top:20px">
+        <h2 style="margin-bottom:12px">Check a queue reference</h2>
+        <div class="field">
+          <label for="lookup-ref">Queue number (for example A024)</label>
+          <input class="input" type="text" id="lookup-ref" maxlength="10" autocomplete="off">
+        </div>
+        <button class="btn btn-outline" type="submit">Check</button>
+        <div id="lookup-result" role="status" aria-live="polite" class="alert"></div>
+      </form>
+    </div>
+    <div id="site-footer"></div>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/queue.js"></script>
+</body>
+</html>

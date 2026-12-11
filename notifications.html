@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notifications - UniQueue</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body data-page="notifications">
+  <div id="site-header"></div>
+
+  <main class="page">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / Notifications</nav>
+      <span class="owner-tag">F4 Notifications, owner: Youssef Ismail (19001557)</span>
+      <h1 class="page-title">Notifications</h1>
+      <p class="page-sub">Reminders and queue updates in one place.</p>
+
+      <div class="pills" role="group" aria-label="Filter notifications">
+        <button type="button" class="pill" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="pill" data-filter="appointment" aria-pressed="false">Appointments</button>
+        <button type="button" class="pill" data-filter="queue" aria-pressed="false">Queue updates</button>
+      </div>
+
+      <div id="list" aria-live="polite"></div>
+    </div>
+    <div id="site-footer"></div>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/notifications.js"></script>
+</body>
+</html>
