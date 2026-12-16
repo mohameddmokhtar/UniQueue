@@ -352,3 +352,14 @@ dialog::backdrop { background: rgba(14, 25, 32, 0.55); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+/* Sticky UniQueue navigation */
+#site-header {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+}
+
+#site-header .site-header {
+    background: var(--page);
+}
