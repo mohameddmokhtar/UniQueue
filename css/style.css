@@ -74,6 +74,12 @@ img { max-width: 100%; }
 
 /* 3. Header and navigation */
 .site-header { background: var(--page); }
+/* 3. Header and navigation */
+    background: var(--page);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
 .header-inner {
   max-width: 1240px; margin: 0 auto; padding: 18px 24px;
   display: flex; align-items: center; gap: 24px;
